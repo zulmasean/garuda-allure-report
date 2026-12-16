@@ -1,1 +1,1 @@
-{"reportName":"GarudaPay Report","testRuns":[],"statistic":{"failed":329,"broken":5,"skipped":0,"passed":2130,"unknown":0,"total":2464},"time":{"start":1796880223772,"stop":1796898491116,"duration":18267344,"minDuration":1387,"maxDuration":60182,"sumDuration":10612388}}
+{"reportName":"GarudaPay Report","testRuns":[],"statistic":{"failed":314,"broken":5,"skipped":6,"passed":2245,"unknown":0,"total":2570},"time":{"start":1797416254652,"stop":1797436612043,"duration":20357391,"minDuration":1355,"maxDuration":69448,"sumDuration":13083244}}
