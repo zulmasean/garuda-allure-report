@@ -1,0 +1,63 @@
+<div>POST to https://reborn-api.gdpay.id/internal-auth/web/company/management/overbooking/group</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;companyGroup&quot;: [
+        &quot;6937f32c7dae52638f8cd60e&quot;,
+        &quot;69f994d4b0e8bf1652e0fb72&quot;,
+        &quot;69f994d4b0e8bf1652e0fb71&quot;,
+        &quot;6a0317a2ef1434298e6f434e&quot;,
+        &quot;6a1e987f219fa63f8e351d95&quot;,
+        &quot;6a3ceac59a39a5104768f727&quot;,
+        &quot;6af2ac9d28f5c0073eab418d&quot;
+    ],
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>x-latitude: 0.0</div>
+        <div>Accept: */*</div>
+        <div>companyGroup: 6937f32c7dae52638f8cd60e,69f994d4b0e8bf1652e0fb72,69f994d4b0e8bf1652e0fb71,6a0317a2ef1434298e6f434e,6a1e987f219fa63f8e351d95,6a3ceac59a39a5104768f727,6af2ac9d28f5c0073eab418d</div>
+        <div>deviceId: 7429fe2d-824f-43b1-8be0-9d3478e773ccs</div>
+        <div>userId: 6a5f28d5760bc3526a752c44</div>
+        <div>x-real-ip: 103.236.190.5</div>
+        <div>Authorization: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ6dWxtYWdyb3VwQGdtYWlsLmNvbSIsImlhdCI6MTc5NzU3MDg4NiwiZXhwIjoxNzk3NjA2ODg2fQ.6y6mugJN2OhSkAq0EzQ4hvFBzsE3ksEqXfBahTaAeng</div>
+        <div>groupName: Ikan Sepat</div>
+        <div>x-longitude: 0.0</div>
+        <div>eulav: PAiaUtNbgU1PwbL4gW54DvyXawMLVXKnLBvl/Al28++r6uCrK5IRynnu6TmIaOSv990nZwXdVFJkgnTh1G82tGZYlVk+d9HIguhn1tUJmg/kDyhiPnFWtx3osQtOGl5mQrsk0N1JfyuOUvAC2+hvHoc3Hsqy/VzCsqZ+uNBd/slx</div>
+        <div>ip-private: 103.236.190.5</div>
+        <div>Accept-Language: en</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;https://reborn-api.gdpay.id/internal-auth/web/company/management/overbooking/group&#39; -H &#39;x-latitude: 0.0&#39; -H &#39;Accept: */*&#39; -H &#39;companyGroup: 6937f32c7dae52638f8cd60e,69f994d4b0e8bf1652e0fb72,69f994d4b0e8bf1652e0fb71,6a0317a2ef1434298e6f434e,6a1e987f219fa63f8e351d95,6a3ceac59a39a5104768f727,6af2ac9d28f5c0073eab418d&#39; -H &#39;deviceId: 7429fe2d-824f-43b1-8be0-9d3478e773ccs&#39; -H &#39;userId: 6a5f28d5760bc3526a752c44&#39; -H &#39;x-real-ip: 103.236.190.5&#39; -H &#39;Authorization: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ6dWxtYWdyb3VwQGdtYWlsLmNvbSIsImlhdCI6MTc5NzU3MDg4NiwiZXhwIjoxNzk3NjA2ODg2fQ.6y6mugJN2OhSkAq0EzQ4hvFBzsE3ksEqXfBahTaAeng&#39; -H &#39;groupName: Ikan Sepat&#39; -H &#39;x-longitude: 0.0&#39; -H &#39;eulav: PAiaUtNbgU1PwbL4gW54DvyXawMLVXKnLBvl/Al28++r6uCrK5IRynnu6TmIaOSv990nZwXdVFJkgnTh1G82tGZYlVk+d9HIguhn1tUJmg/kDyhiPnFWtx3osQtOGl5mQrsk0N1JfyuOUvAC2+hvHoc3Hsqy/VzCsqZ+uNBd/slx&#39; -H &#39;ip-private: 103.236.190.5&#39; -H &#39;Accept-Language: en&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;companyGroup&quot;: [
+        &quot;6937f32c7dae52638f8cd60e&quot;,
+        &quot;69f994d4b0e8bf1652e0fb72&quot;,
+        &quot;69f994d4b0e8bf1652e0fb71&quot;,
+        &quot;6a0317a2ef1434298e6f434e&quot;,
+        &quot;6a1e987f219fa63f8e351d95&quot;,
+        &quot;6a3ceac59a39a5104768f727&quot;,
+        &quot;6af2ac9d28f5c0073eab418d&quot;
+    ],
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false
+}&#39;
+</div>
