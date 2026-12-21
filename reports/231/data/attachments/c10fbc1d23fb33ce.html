@@ -1,0 +1,38 @@
+<div>POST to https://reborn-bck-api.gdpay.id/backoffice-auth/web/backoffice/reckon</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJoYXN0dXJ5QGNyZWVweS5wYXN0YSIsImlhdCI6MTc5Nzg2MzI0MiwiZXhwIjoxNzk3ODk5MjQyfQ.R0kwxngHa8tw3rB9GTA_Ux37LyPVV_3-b9UJHgatP7Y</div>
+        <div>Accept: */*</div>
+        <div>pbyv: D3Fr6kAHDoO6RKV66KSR/D88yixOE12MnmwB4bNvJEYIkO0BEWOeWTwzIRzQJshRknMiAtT1JyF33DGvtTuXvpptjkCMJCDj</div>
+        <div>type: company</div>
+        <div>deviceId: 7429fe2d-824f-43b1-8be0-9d3478e773ccs</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;https://reborn-bck-api.gdpay.id/backoffice-auth/web/backoffice/reckon&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJoYXN0dXJ5QGNyZWVweS5wYXN0YSIsImlhdCI6MTc5Nzg2MzI0MiwiZXhwIjoxNzk3ODk5MjQyfQ.R0kwxngHa8tw3rB9GTA_Ux37LyPVV_3-b9UJHgatP7Y&#39; -H &#39;Accept: */*&#39; -H &#39;pbyv: D3Fr6kAHDoO6RKV66KSR/D88yixOE12MnmwB4bNvJEYIkO0BEWOeWTwzIRzQJshRknMiAtT1JyF33DGvtTuXvpptjkCMJCDj&#39; -H &#39;type: company&#39; -H &#39;deviceId: 7429fe2d-824f-43b1-8be0-9d3478e773ccs&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false
+}&#39;
+</div>

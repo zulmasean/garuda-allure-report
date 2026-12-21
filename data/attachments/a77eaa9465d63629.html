@@ -1,0 +1,44 @@
+<div>POST to https://reborn-bck-api.gdpay.id/backoffice-auth/web/backoffice/reckon/checking/qr/unflagged</div>
+
+<h4>Body</h4>
+<div>
+    <pre class="preformated-text">
+{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false,
+    &quot;startDate&quot;: &quot;2026-12-21 00:00:00&quot;,
+    &quot;channelId&quot;: &quot;69e19d8eda790478a03c693e&quot;,
+    &quot;lastDate&quot;: &quot;2026-12-21 23:59:59&quot;
+}    </pre>
+</div>
+
+<h4>Headers</h4>
+<div>
+        <div>Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJoYXN0dXJ5QGNyZWVweS5wYXN0YSIsImlhdCI6MTc5Nzg2NDI5OSwiZXhwIjoxNzk3OTAwMjk5fQ.QRV34dkz2qAq8lzES7fOJLSnDn_0t9K5SAm8Qc_USvU</div>
+        <div>Accept: */*</div>
+        <div>pbyv: iqoLj64LITvJ2k+SqKt52Pmj4eknU6/Y36EO9oPDB+GfDZWpA6TqEnJ/INqtHj7JWS3262Xei7wL+N2RNbscDSGQ68WQEls4</div>
+        <div>type: company</div>
+        <div>userId: 69e6fa62f1eecd0ca7918819</div>
+        <div>Content-Type: application/json</div>
+</div>
+
+
+
+<h4>Curl</h4>
+<div>
+curl -v -X POST &#39;https://reborn-bck-api.gdpay.id/backoffice-auth/web/backoffice/reckon/checking/qr/unflagged&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJoYXN0dXJ5QGNyZWVweS5wYXN0YSIsImlhdCI6MTc5Nzg2NDI5OSwiZXhwIjoxNzk3OTAwMjk5fQ.QRV34dkz2qAq8lzES7fOJLSnDn_0t9K5SAm8Qc_USvU&#39; -H &#39;Accept: */*&#39; -H &#39;pbyv: iqoLj64LITvJ2k+SqKt52Pmj4eknU6/Y36EO9oPDB+GfDZWpA6TqEnJ/INqtHj7JWS3262Xei7wL+N2RNbscDSGQ68WQEls4&#39; -H &#39;type: company&#39; -H &#39;userId: 69e6fa62f1eecd0ca7918819&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;enablePage&quot;: true,
+    &quot;size&quot;: 1,
+    &quot;limit&quot;: 1,
+    &quot;sort&quot;: &quot;createdDate==desc&quot;,
+    &quot;page&quot;: 0,
+    &quot;reverse&quot;: false,
+    &quot;startDate&quot;: &quot;2026-12-21 00:00:00&quot;,
+    &quot;channelId&quot;: &quot;69e19d8eda790478a03c693e&quot;,
+    &quot;lastDate&quot;: &quot;2026-12-21 23:59:59&quot;
+}&#39;
+</div>
